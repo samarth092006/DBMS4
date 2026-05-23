@@ -1,0 +1,221 @@
+[
+  {
+    "_id": "6a11585a2aae1026a14d3b7c",
+    "user_id": "6a1157fb2aae1026a14d3b78",
+    "flight_id": "6a0f135dd02866300d665bc4",
+    "booking_date": "2026-05-23T07:33:46.757000",
+    "status": "Confirmed",
+    "user": {
+      "id": "6a1157fb2aae1026a14d3b78",
+      "name": "shreesh",
+      "email": "shreesh@gmail.com"
+    },
+    "flight": {
+      "id": "6a0f135dd02866300d665bc4",
+      "airline": "Vistara",
+      "source": "Delhi",
+      "destination": "Bangalore",
+      "route": "DEL-LUC-MUM-BAN",
+      "departure_time": "08:38",
+      "arrival_time": "20:05",
+      "duration": "2h 15min",
+      "stops": 2,
+      "price": 8642
+    }
+  },
+  {
+    "_id": "6a114f2e247d1021801f743d",
+    "user_id": "6a114e63247d1021801f743c",
+    "flight_id": "6a0f1357d02866300d662307",
+    "booking_date": "2026-05-23T06:54:38.763000",
+    "status": "Confirmed",
+    "user": {
+      "id": "6a114e63247d1021801f743c",
+      "name": "vishnu",
+      "email": "vishnu@gmail.com"
+    },
+    "flight": {
+      "id": "6a0f1357d02866300d662307",
+      "airline": "Alliance Air",
+      "source": "Bangalore",
+      "destination": "Hyderabad",
+      "route": "BAN-GUW-MUM-HYD",
+      "departure_time": "18:35",
+      "arrival_time": "23:04",
+      "duration": "3h 30min",
+      "stops": 2,
+      "price": 5530
+    }
+  },
+  {
+    "_id": "6a113c6cd63a787c5d2b6288",
+    "user_id": "6a113bfed63a787c5d2b6287",
+    "flight_id": "6a0f1358d02866300d6625c1",
+    "booking_date": "2026-05-23T05:34:36.172000",
+    "status": "Confirmed",
+    "user": {
+      "id": "6a113bfed63a787c5d2b6287",
+      "name": "varun",
+      "email": "varun@gmail.com"
+    },
+    "flight": {
+      "id": "6a0f1358d02866300d6625c1",
+      "airline": "IndiGo",
+      "source": "Bangalore",
+      "destination": "Mumbai",
+      "route": "BAN-SUR-RAI-HYD-MUM",
+      "departure_time": "01:49",
+      "arrival_time": "16:31",
+      "duration": "14h 30min",
+      "stops": 3,
+      "price": 15220
+    }
+  },
+  {
+    "_id": "6a113bccd63a787c5d2b6286",
+    "user_id": "6a0f19bab9352399ccb1fbf0",
+    "flight_id": "6a0f135bd02866300d66476c",
+    "booking_date": "2026-05-23T05:31:56.138000",
+    "status": "Confirmed",
+    "flight": {
+      "id": "6a0f135bd02866300d66476c",
+      "airline": "Air India",
+      "source": "Pune",
+      "destination": "Bangalore",
+      "route": "PUN-GOA-IND-BAN",
+      "departure_time": "14:01",
+      "arrival_time": "21:15",
+      "duration": "2h 15min",
+      "stops": 2,
+      "price": 9428
+    }
+  },
+  {
+    "_id": "6a109cdb3b0f99346d89af4d",
+    "user_id": "6a0f19bab9352399ccb1fbf0",
+    "flight_id": "6a0f1357d02866300d6622ff",
+    "booking_date": "2026-05-22T18:13:47.569000",
+    "status": "Cancelled",
+    "cancelled_at": "2026-05-22T18:13:55.256000",
+    "flight": {
+      "id": "6a0f1357d02866300d6622ff",
+      "airline": "Alliance Air",
+      "source": "Chennai",
+      "destination": "Kolkata",
+      "route": "CHE-LUC-IND-KOL",
+      "departure_time": "23:27",
+      "arrival_time": "02:56",
+      "duration": "13h 15min",
+      "stops": 2,
+      "price": 9720
+    }
+  },
+  {
+    "_id": "6a109aa827cafcfdda353386",
+    "user_id": "6a0f19bab9352399ccb1fbf0",
+    "flight_id": "6a0f1358d02866300d662495",
+    "booking_date": "2026-05-22T18:04:24.899000",
+    "status": "Cancelled",
+    "cancelled_at": "2026-05-22T18:05:31.521000",
+    "flight": {
+      "id": "6a0f1358d02866300d662495",
+      "airline": "IndiGo",
+      "source": "Bangalore",
+      "destination": "Chennai",
+      "route": "BAN-GOA-VAR-CHE",
+      "departure_time": "01:55",
+      "arrival_time": "08:37",
+      "duration": "10h 30min",
+      "stops": 2,
+      "price": 13147
+    }
+  },
+  {
+    "_id": "6a1098cf1cef50ce2901b84a",
+    "user_id": "6a1098361cef50ce2901b848",
+    "flight_id": "6a0f1358d02866300d662586",
+    "booking_date": "2026-05-22T17:56:31.686000",
+    "status": "Cancelled",
+    "cancelled_at": "2026-05-22T17:56:48.883000",
+    "user": {
+      "id": "6a1098361cef50ce2901b848",
+      "name": "Food",
+      "email": "food@gmail.com"
+    },
+    "flight": {
+      "id": "6a0f1358d02866300d662586",
+      "airline": "Akasa Air",
+      "source": "Kolkata",
+      "destination": "Mumbai",
+      "route": "KOL-COC-DEL-MUM",
+      "departure_time": "09:35",
+      "arrival_time": "07:35",
+      "duration": "7h 30min",
+      "stops": 2,
+      "price": 5947
+    }
+  },
+  {
+    "_id": "6a1098451cef50ce2901b849",
+    "user_id": "6a1098361cef50ce2901b848",
+    "flight_id": "6a0f1358d02866300d662490",
+    "booking_date": "2026-05-22T17:54:13.150000",
+    "status": "Cancelled",
+    "cancelled_at": "2026-05-22T17:54:44.974000",
+    "user": {
+      "id": "6a1098361cef50ce2901b848",
+      "name": "Food",
+      "email": "food@gmail.com"
+    },
+    "flight": {
+      "id": "6a0f1358d02866300d662490",
+      "airline": "Star Air",
+      "source": "Mumbai",
+      "destination": "Kolkata",
+      "route": "MUM-BAN-GOA-COC-KOL",
+      "departure_time": "20:09",
+      "arrival_time": "12:48",
+      "duration": "15h 0min",
+      "stops": 3,
+      "price": 9970
+    }
+  },
+  {
+    "_id": "6a0f177290adf8e235ab6a6e",
+    "user_id": "6a0ee899f7740e87efd12c79",
+    "flight_id": "6a0f135dd02866300d665791",
+    "booking_date": "2026-05-21T14:32:18.730000",
+    "status": "Confirmed",
+    "flight": {
+      "id": "6a0f135dd02866300d665791",
+      "airline": "Star Air",
+      "source": "Mumbai",
+      "destination": "Kolkata",
+      "route": "MUM-KOL",
+      "departure_time": "06:39",
+      "arrival_time": "09:24",
+      "duration": "5h 0min",
+      "stops": 0,
+      "price": 3016
+    }
+  },
+  {
+    "_id": "6a0f154590adf8e235ab6a6d",
+    "user_id": "6a0ee899f7740e87efd12c79",
+    "flight_id": "6a0f135dd02866300d665791",
+    "booking_date": "2026-05-21T14:23:01.546000",
+    "status": "Confirmed",
+    "flight": {
+      "id": "6a0f135dd02866300d665791",
+      "airline": "Star Air",
+      "source": "Mumbai",
+      "destination": "Kolkata",
+      "route": "MUM-KOL",
+      "departure_time": "06:39",
+      "arrival_time": "09:24",
+      "duration": "5h 0min",
+      "stops": 0,
+      "price": 3016
+    }
+  }
+]

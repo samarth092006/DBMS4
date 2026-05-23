@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | SkyRoute</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="index.html">SkyRoute</a>
+    <div class="nav-links"><a href="index.html">Search</a><button id="logoutBtn" class="ghost-btn">Logout</button></div>
+  </nav>
+  <main class="dashboard">
+    <section class="profile-panel">
+      <h1>Your dashboard</h1>
+      <p id="profileSummary"></p>
+      <div class="metric-row">
+        <div><strong id="totalBookings">0</strong><span>Total bookings</span></div>
+        <div><strong id="cancelledBookings">0</strong><span>Cancelled</span></div>
+      </div>
+    </section>
+    <section>
+      <div class="section-head">
+        <h2>Booking history</h2>
+        <label class="inline-check"><input id="showCancelled" type="checkbox" checked> Show cancelled</label>
+      </div>
+      <div id="bookingHistory" class="booking-list"></div>
+    </section>
+  </main>
+  <div id="toast" class="toast hidden"></div>
+  <script src="js/auth.js?v=20260522i"></script>
+  <script src="js/booking.js?v=20260522h"></script>
+</body>
+</html>

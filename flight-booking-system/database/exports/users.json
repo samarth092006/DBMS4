@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "6a1157fb2aae1026a14d3b78",
+    "name": "shreesh",
+    "email": "shreesh@gmail.com",
+    "password": "$2b$12$mw2pEmpZH5so4UKcj1szhOxRmv3S6LNc6ze.vr922zX024C9AiObC",
+    "created_at": "2026-05-23T07:32:11.222000",
+    "password_note": "Password is stored as a bcrypt hash."
+  },
+  {
+    "_id": "6a114e63247d1021801f743c",
+    "name": "vishnu",
+    "email": "vishnu@gmail.com",
+    "password": "$2b$12$87PQweV1GP6Lh8IHVyGE2uC42eJgCkza5d/mye6EizL2TJYnw76vK",
+    "created_at": "2026-05-23T06:51:15.166000",
+    "password_note": "Password is stored as a bcrypt hash."
+  },
+  {
+    "_id": "6a113bfed63a787c5d2b6287",
+    "name": "varun",
+    "email": "varun@gmail.com",
+    "password": "$2b$12$yOlJbu5cvG3x1HIkzmUHNOnFwlTFYQ13Srf5D2FEjZvSc5PEGynxK",
+    "created_at": "2026-05-23T05:32:46.222000",
+    "password_note": "Password is stored as a bcrypt hash."
+  },
+  {
+    "_id": "6a1098361cef50ce2901b848",
+    "name": "Food",
+    "email": "food@gmail.com",
+    "password": "$2b$12$2QIr5KvVNDqBss.wRbjXrOjdnJquiQ6jKAXJEWz5wL9tJXVaj1d.2",
+    "created_at": "2026-05-22T17:53:58.498000",
+    "password_note": "Password is stored as a bcrypt hash."
+  }
+]

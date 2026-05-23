@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flight Booking & Recommendation System</title>
+  <link rel="stylesheet" href="css/style.css?v=20260522e">
+</head>
+<body class="search-page">
+  <nav class="navbar">
+    <a class="brand" href="index.html">SkyRoute</a>
+    <div class="nav-links">
+      <a href="index.html">Search</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="admin.html">Admin</a>
+      <a id="loginLink" href="login.html">Login</a>
+      <button id="logoutBtn" class="ghost-btn hidden">Logout</button>
+    </div>
+  </nav>
+
+  <main class="search-layout">
+    <aside class="filter-panel">
+      <div class="panel-title">
+        <span>Filters</span>
+        <small>Refine results</small>
+      </div>
+      <label>Airline <input id="airline" type="text" placeholder="Air India"></label>
+      <label>Stops
+        <select id="stops">
+          <option value="">Any</option>
+          <option value="0">Non-stop</option>
+          <option value="1">1 stop</option>
+          <option value="2">2 stops</option>
+          <option value="3">3 stops</option>
+        </select>
+      </label>
+      <label>Max price <input id="maxPrice" type="number" min="1" placeholder="10000"></label>
+      <label>Max duration <input id="maxDuration" type="number" min="1" placeholder="Minutes"></label>
+      <label>Sort by
+        <select id="sortBy">
+          <option value="">Recommended</option>
+          <option value="cheapest">Cheapest first</option>
+          <option value="fastest">Fastest first</option>
+        </select>
+      </label>
+      <button id="clearFilters" type="button" class="secondary-btn">Clear filters</button>
+    </aside>
+
+    <section class="content-panel">
+      <section class="search-hero-card">
+        <p class="search-kicker">Flight Search</p>
+        <form id="searchForm" class="search-box">
+          <label>From <input id="source" type="text" required placeholder="Delhi" list="cityOptions"></label>
+          <label>To <input id="destination" type="text" required placeholder="Bangalore" list="cityOptions"></label>
+          <button type="submit">Search flights</button>
+        </form>
+
+        <div class="section-head">
+          <h2>Recommendations</h2>
+          <span id="resultCount"></span>
+        </div>
+        <div id="recommendations" class="recommendation-grid"></div>
+
+        <div class="section-head">
+          <h2>Available Flights</h2>
+        </div>
+        <div id="flightResults" class="flight-grid"></div>
+      </section>
+      <datalist id="cityOptions">
+        <option value="Delhi"></option>
+        <option value="Bangalore"></option>
+        <option value="Mumbai"></option>
+        <option value="Kolkata"></option>
+        <option value="Chennai"></option>
+        <option value="Hyderabad"></option>
+        <option value="Ahmedabad"></option>
+        <option value="Pune"></option>
+        <option value="Jaipur"></option>
+        <option value="Guwahati"></option>
+      </datalist>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="js/auth.js?v=20260522i"></script>
+  <script src="js/app.js?v=20260522f"></script>
+</body>
+</html>

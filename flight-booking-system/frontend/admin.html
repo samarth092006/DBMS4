@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | SkyRoute</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="index.html">SkyRoute Admin</a>
+    <div class="nav-links"><a href="index.html">Search</a><button id="adminLogout" class="ghost-btn hidden">Logout</button></div>
+  </nav>
+  <main class="admin-layout">
+    <section id="adminLoginPanel" class="auth-card compact">
+      <h1>Admin login</h1>
+      <form id="adminLoginForm">
+        <label>Email <input id="adminEmail" type="email" value="admin@gmail.com" required></label>
+        <label>Password <input id="adminPassword" type="password" value="admin123" required></label>
+        <button type="submit">Open dashboard</button>
+      </form>
+    </section>
+
+    <section id="adminDashboard" class="hidden">
+      <div class="section-head"><h1>Admin Dashboard</h1><button id="refreshAdmin">Refresh</button></div>
+      <div id="analyticsCards" class="metric-grid"></div>
+      <div id="charts" class="chart-grid"></div>
+
+      <section class="admin-grid">
+        <form id="flightForm" class="manage-form">
+          <h2>Add or update flight</h2>
+          <p class="form-note">Use this panel to add a new flight or edit one from the list.</p>
+          <input id="flightId" type="hidden">
+          <div class="form-grid">
+            <label>Airline <input id="fAirline" required></label>
+            <label>Source <input id="fSource" required></label>
+            <label>Destination <input id="fDestination" required></label>
+            <label>Route <input id="fRoute" placeholder="Auto: Source-Destination"></label>
+            <label>Departure <input id="fDeparture" required placeholder="10:30"></label>
+            <label>Arrival <input id="fArrival" required placeholder="12:45"></label>
+            <label>Duration <input id="fDuration" required placeholder="2h 15min"></label>
+            <label>Stops <input id="fStops" type="number" min="0" value="0" required></label>
+            <label>Price <input id="fPrice" type="number" min="1" required></label>
+            <label>Date <input id="fDate" type="date"></label>
+            <label class="full-field">Info <input id="fInfo" value="No info"></label>
+          </div>
+          <div class="button-row"><button type="submit">Save flight</button><button id="clearFlightForm" type="button" class="secondary-btn">Clear</button></div>
+        </form>
+        <div>
+          <h2>Manage flights</h2>
+          <div id="adminFlights" class="admin-list"></div>
+        </div>
+      </section>
+
+      <section class="admin-grid">
+        <div><h2>Users</h2><div id="adminUsers" class="admin-list"></div></div>
+        <div><h2>Bookings</h2><div id="adminBookings" class="admin-list"></div></div>
+      </section>
+    </section>
+  </main>
+  <div id="toast" class="toast hidden"></div>
+  <script src="js/auth.js?v=20260522b"></script>
+  <script src="js/admin.js?v=20260522b"></script>
+</body>
+</html>

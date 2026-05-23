@@ -1,0 +1,16 @@
+INFO:     127.0.0.1:49404 - "GET / HTTP/1.1" 200 OK
+Exported C:\Users\samar\OneDrive\Desktop\DBMS\flight-booking-system\database\exports\users.json
+INFO:     127.0.0.1:49683 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49683 - "GET /api/flights/search?source=Mumbai&destination=Kolkata HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49683 - "POST /api/bookings/book HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49695 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64998 - "OPTIONS /api/flights/search?source=Chennai&destination=Kolkata HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64998 - "GET /api/flights/search?source=Chennai&destination=Kolkata HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64998 - "OPTIONS /api/bookings/book HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64998 - "POST /api/bookings/book HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64998 - "OPTIONS /api/bookings/my-bookings/6a0f19bab9352399ccb1fbf0?include_cancelled=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64998 - "GET /api/bookings/my-bookings/6a0f19bab9352399ccb1fbf0?include_cancelled=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55190 - "OPTIONS /api/bookings/cancel/6a109cdb3b0f99346d89af4d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55190 - "DELETE /api/bookings/cancel/6a109cdb3b0f99346d89af4d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55190 - "GET /api/bookings/my-bookings/6a0f19bab9352399ccb1fbf0?include_cancelled=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55584 - "OPTIONS /api/bookings/my-bookings/6a0f19bab9352399ccb1fbf0?include_cancelled=true HTTP/1.1" 200 OK

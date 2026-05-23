@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymongo
+pandas
+bcrypt
+python-jose
+passlib[bcrypt]
+python-multipart
+pydantic
